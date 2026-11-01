@@ -504,6 +504,18 @@ figure.cover {
     vertical-align: bottom;
   }
 
+  .cover-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 135px;
+    height: 200px;
+    padding: 0.5rem;
+    color: var(--global-text-color);
+    background-color: var(--global-code-bg-color);
+    border: 1px solid var(--global-divider-color);
+  }
+
   figcaption.abandoned {
     font-family: monospace;
     color: #23212d;

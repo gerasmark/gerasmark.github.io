@@ -7,7 +7,8 @@ dropdown: true
 children:
   - title: bookshelf
     permalink: /books/
-  - title: divider
-  - title: blog
-    permalink: /blog/
+  - title: screening room
+    permalink: /movies/
+  - title: travel
+    permalink: /travel/
 ---

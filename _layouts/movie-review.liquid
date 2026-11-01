@@ -1,0 +1,110 @@
+---
+layout: default
+---
+{% assign year = page.date | date: '%Y' %}
+{% assign tags = page.tags | join: '' %}
+{% assign categories = page.categories | join: '' %}
+
+<div class="post">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+    {% if page.director or page.released %}
+      <p class="post-meta">
+        {% if page.director %}
+          {{ page.director }}
+        {% endif %}
+        {% if page.director and page.released %} &nbsp;&middot;&nbsp; {% endif %}
+        {% if page.released %}
+          {{ page.released }}
+        {% endif %}
+      </p>
+    {% endif %}
+
+    <p class="post-meta">
+      <i class="fa-solid fa-film fa-sm"></i> <em>{{ page.date | date: '%-d %B %Y' }}</em>
+      {% if page.stars %}
+        &nbsp;&middot;&nbsp;
+        {% if page.letterboxd %}
+          <a target="_blank" href="{{ page.letterboxd }}">
+        {% endif %}
+        {% assign full_stars = page.stars | floor %}
+        {% assign half_star = page.stars | minus: full_stars %}
+        {% assign empty_stars = 5 | minus: full_stars %}
+        {% if half_star > 0 %}
+          {% assign empty_stars = empty_stars | minus: 1 %}
+        {% endif %}
+        {% for i in (1..full_stars) -%}
+          <i class="fa-solid fa-star fa-sm"></i>
+        {%- endfor -%}
+        {%- if half_star > 0 %}<i class="fa-solid fa-star-half-stroke fa-sm"></i>{% endif -%}
+        {%- for i in (1..empty_stars) -%}
+          <i class="fa-regular fa-star fa-sm"></i>
+        {%- endfor -%}
+        {% if page.letterboxd %}
+          </a>
+        {% endif %}
+      {% endif %}
+    </p>
+
+    <p class="post-tags">
+      <a href="{{ year | prepend: '/movies/' | relative_url }}"> <i class="fa-solid fa-calendar fa-sm"></i> {{ year }}</a>
+      {% if tags != '' %}
+        &nbsp;&middot;&nbsp;
+        {% for tag in page.tags %}
+          <a href="{{ tag | slugify | prepend: '/movies/tag/' | relative_url }}"> <i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}</a>
+          {% unless forloop.last %}
+            &nbsp;
+          {% endunless %}
+        {% endfor %}
+      {% endif %}
+
+      {% if categories != '' %}
+        &nbsp;&middot;&nbsp;
+        {% for category in page.categories %}
+          <a href="{{ category | slugify | prepend: '/movies/category/' | relative_url }}"> <i class="fa-solid fa-tag fa-sm"></i> {{ category }}</a>
+          {% unless forloop.last %}
+            &nbsp;
+          {% endunless %}
+        {% endfor %}
+      {% endif %}
+    </p>
+    <hr>
+  </header>
+
+  <article>
+    {% if page.poster %}
+      <figure class="movie-poster">
+        <img alt="{{ page.title }} poster" src="{{ page.poster | relative_url }}">
+      </figure>
+    {% endif %}
+    {% if content == '' %}
+      <h4>{{ page.status | upcase }}</h4>
+    {% else %}
+      {{ content }}
+    {% endif %}
+  </article>
+
+  {% if site.giscus and page.giscus_comments %}
+    {% include giscus.liquid %}
+  {% endif %}
+</div>
+
+<style>
+  .movie-poster img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto 1rem;
+  }
+
+  @media screen and (min-width: 600px) {
+    .movie-poster {
+      float: right;
+      margin: 0 0 1rem 1.5rem;
+    }
+
+    .movie-poster img {
+      width: 250px;
+    }
+  }
+</style>
