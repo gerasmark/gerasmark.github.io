@@ -3,7 +3,8 @@ layout: page
 title: travel
 permalink: /travel/
 description: Places I have been and notes from the road.
-nav: false
+nav: true
+nav_order: 4
 ---
 
 {% assign trips = site.travels | sort: "date" | reverse %}

@@ -186,6 +186,9 @@
     <div class="periodical">
       {{ entry.note | strip }}
     </div>
+    {% if entry.summary %}
+      <p class="mt-2 mb-2">{{ entry.summary | strip }}</p>
+    {% endif %}
 
     <!-- Links/Buttons -->
     <div class="links">
@@ -381,7 +384,7 @@
       <div class="bibtex hidden">
         {% highlight bibtex %}
         {{- entry.bibtex | hideCustomBibtex -}}
-        {% endhighlight %}
+      {% endhighlight %}
       </div>
     {% endif %}
 
