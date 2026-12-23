@@ -160,8 +160,7 @@ collections:
   projects:
     output: true
   travels:
-    output: true
-    permalink: /travel/:name/
+    output: false # shown as pins on the map in /travel/, without pages of their own
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
