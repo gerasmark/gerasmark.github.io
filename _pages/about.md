@@ -25,8 +25,4 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm an **AI Research Engineer** working where machine learning research meets production software engineering. My background is in machine learning and deep learning, with a focus on **Large Language Models** and **Music Information Retrieval and Generation**.
-
-I enjoy taking ideas from research prototype to reliable, deployed system. If any of this overlaps with what you're working on, feel free to reach out. I'm always happy to talk.
-
-I like talking about life and engineering in [my blog](https://gerasmark.bearblog.dev/).
+I'm an AI Research Engineer, working on [EU-funded research projects]({{ '/projects/' | relative_url }}) with a focus on Large Language Models and explainable AI. I enjoy taking ideas from research prototype to reliable, deployed system. I like talking about life and engineering in [my blog](https://gerasmark.bearblog.dev/). If any of this overlaps with what you're working on, feel free to reach out.
