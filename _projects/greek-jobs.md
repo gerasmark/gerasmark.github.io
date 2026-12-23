@@ -2,7 +2,7 @@
 layout: page
 title: Greek Jobs
 description: An interactive map of the Greek labour market, built on official statistics.
-img: assets/img/projects/greek-jobs-treemap.png
+img: assets/img/projects/greek-jobs.svg
 importance: 2
 category: applications
 github: https://github.com/gerasmark/greek-jobs

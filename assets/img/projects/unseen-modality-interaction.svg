@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1078 519" width="1078" height="519" role="img">
+<title>Seven inputs, two of them missing, combined to find a video</title>
+<rect width="1078" height="519" fill="#1b1147"/>
+<path d="M200 50.0C420 50.0 440 259.5 650 259.5" fill="none" stroke="#35c9d6" stroke-width="7" stroke-linecap="round" />
+<path d="M200 119.8C420 119.8 440 259.5 650 259.5" fill="none" stroke="#ffcf4a" stroke-width="7" stroke-linecap="round" />
+<path d="M200 189.7C420 189.7 440 259.5 650 259.5" fill="none" stroke="#ff7a59" stroke-width="7" stroke-linecap="round" stroke-dasharray="3 16" stroke-opacity="0.55"/>
+<path d="M200 259.5C420 259.5 440 259.5 650 259.5" fill="none" stroke="#6ee7a0" stroke-width="7" stroke-linecap="round" />
+<path d="M200 329.3C420 329.3 440 259.5 650 259.5" fill="none" stroke="#b79cff" stroke-width="7" stroke-linecap="round" />
+<path d="M200 399.2C420 399.2 440 259.5 650 259.5" fill="none" stroke="#ff8fc7" stroke-width="7" stroke-linecap="round" stroke-dasharray="3 16" stroke-opacity="0.55"/>
+<path d="M200 469.0C420 469.0 440 259.5 650 259.5" fill="none" stroke="#8fd0ff" stroke-width="7" stroke-linecap="round" />
+<circle cx="190" cy="50.0" r="25" fill="#35c9d6"/>
+<circle cx="190" cy="119.8" r="25" fill="#ffcf4a"/>
+<circle cx="190" cy="189.7" r="25" fill="#1b1147" stroke="#ff7a59" stroke-width="5" stroke-dasharray="9 8"/>
+<circle cx="190" cy="259.5" r="25" fill="#6ee7a0"/>
+<circle cx="190" cy="329.3" r="25" fill="#b79cff"/>
+<circle cx="190" cy="399.2" r="25" fill="#1b1147" stroke="#ff8fc7" stroke-width="5" stroke-dasharray="9 8"/>
+<circle cx="190" cy="469.0" r="25" fill="#8fd0ff"/>
+<path d="M650 259.5h170" stroke="#fff" stroke-width="8"/>
+<circle cx="650" cy="259.5" r="66" fill="#fff"/>
+<path d="M622 259.5h56M650 231.5v56" stroke="#1b1147" stroke-width="11" stroke-linecap="round"/>
+<rect x="820" y="179.5" width="190" height="160" rx="22" fill="none" stroke="#fff" stroke-width="8"/>
+<path d="M890 221.5v76l64-38z" fill="#fff" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+</svg>

@@ -2,6 +2,7 @@
 layout: page
 title: MultiCover
 description: Music cover generation across cultures and instruments, with two public datasets.
+img: assets/img/projects/multicover.svg
 importance: 1
 category: research
 related_publications: true

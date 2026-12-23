@@ -275,3 +275,23 @@ ul.task-list input[type="checkbox"] {
 .d2h-diff-table {
   position: relative;
 }
+
+// Tables inside project pages
+.post article table {
+  margin-bottom: 1.5rem;
+  color: var(--global-text-color);
+
+  th,
+  td {
+    padding: 0.35rem 0.75rem 0.35rem 0;
+    border-color: var(--global-divider-color);
+    color: inherit;
+  }
+}
+
+.post article .table-responsive {
+  th,
+  td {
+    white-space: nowrap;
+  }
+}

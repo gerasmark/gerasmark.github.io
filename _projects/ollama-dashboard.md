@@ -2,6 +2,7 @@
 layout: page
 title: Ollama Dashboard
 description: Self-hosted monitoring for local LLM deployments with Prometheus and Grafana.
+img: assets/img/projects/ollama-dashboard.svg
 importance: 3
 category: applications
 github: https://github.com/gerasmark/ollama-dashboard

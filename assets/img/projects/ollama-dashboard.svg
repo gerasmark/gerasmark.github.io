@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1078 519" width="1078" height="519" role="img">
+<title>A local server feeding a monitoring dashboard</title>
+<rect width="1078" height="519" fill="#1b1147"/>
+<rect x="60" y="95" width="290" height="98" rx="16" fill="none" stroke="#fff" stroke-width="8"/>
+<circle cx="110" cy="144" r="15" fill="#6ee7a0"/>
+<path d="M165 144h135" stroke="#b79cff" stroke-width="12" stroke-linecap="round"/>
+<rect x="60" y="210" width="290" height="98" rx="16" fill="none" stroke="#fff" stroke-width="8"/>
+<circle cx="110" cy="259" r="15" fill="#6ee7a0"/>
+<path d="M165 259h135" stroke="#b79cff" stroke-width="12" stroke-linecap="round"/>
+<rect x="60" y="325" width="290" height="98" rx="16" fill="none" stroke="#fff" stroke-width="8"/>
+<circle cx="110" cy="374" r="15" fill="#ffcf4a"/>
+<path d="M165 374h135" stroke="#b79cff" stroke-width="12" stroke-linecap="round"/>
+<path d="M392 259.5h48m-20-20l20 20l-20 20" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="55" width="528" height="409" rx="22" fill="#2b1f63"/>
+<path d="M530 205L590 165L645 185L705 115L765 150L830 95L890 135L978 100" fill="none" stroke="#35c9d6" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="530" y="370" width="26" height="60" rx="6" fill="#ff7a59"/>
+<rect x="570" y="325" width="26" height="105" rx="6" fill="#ffcf4a"/>
+<rect x="610" y="350" width="26" height="80" rx="6" fill="#ff7a59"/>
+<rect x="650" y="290" width="26" height="140" rx="6" fill="#ffcf4a"/>
+<rect x="690" y="315" width="26" height="115" rx="6" fill="#ff7a59"/>
+<rect x="730" y="270" width="26" height="160" rx="6" fill="#ffcf4a"/>
+<g fill="none" stroke-width="26" stroke-linecap="round"><path d="M790 415a82 82 0 0 1 164 0" stroke="#4a3b8f"/><path d="M790 415a82 82 0 0 1 123-71" stroke="#6ee7a0"/></g>
+</svg>

@@ -2,7 +2,7 @@
 layout: page
 title: Morning Brief
 description: A daily Greek news briefing, clustered, ranked and summarised with LLMs.
-img: assets/img/projects/morning-brief.png
+img: assets/img/projects/morning-brief.svg
 importance: 1
 category: applications
 github: https://github.com/gerasmark/morning-brief
