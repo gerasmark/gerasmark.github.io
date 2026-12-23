@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1078 519" width="1078" height="519" role="img">
+<title>News stories gathered into one ranked page as the sun rises</title>
+<rect width="1078" height="519" fill="#1b1147"/>
+<g transform="rotate(-8 125 102)"><rect x="60" y="60" width="130" height="85" rx="12" fill="#35c9d6"/><path d="M80 90h90M80 115h55" stroke="#1b1147" stroke-width="9" stroke-linecap="round"/></g>
+<g transform="rotate(6 290 172)"><rect x="225" y="130" width="130" height="85" rx="12" fill="#ffcf4a"/><path d="M245 160h90M245 185h55" stroke="#1b1147" stroke-width="9" stroke-linecap="round"/></g>
+<g transform="rotate(5 135 267)"><rect x="70" y="225" width="130" height="85" rx="12" fill="#ff8fc7"/><path d="M90 255h90M90 280h55" stroke="#1b1147" stroke-width="9" stroke-linecap="round"/></g>
+<g transform="rotate(-6 305 342)"><rect x="240" y="300" width="130" height="85" rx="12" fill="#6ee7a0"/><path d="M260 330h90M260 355h55" stroke="#1b1147" stroke-width="9" stroke-linecap="round"/></g>
+<g transform="rotate(-4 145 427)"><rect x="80" y="385" width="130" height="85" rx="12" fill="#ff7a59"/><path d="M100 415h90M100 440h55" stroke="#1b1147" stroke-width="9" stroke-linecap="round"/></g>
+<path d="M445 259.5h48m-20-20l20 20l-20 20" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M882.2 131.0L909.9 115.0" stroke="#ffcf4a" stroke-width="10" stroke-linecap="round"/>
+<path d="M839.0 87.8L855.0 60.1" stroke="#ffcf4a" stroke-width="10" stroke-linecap="round"/>
+<path d="M780.0 72.0L780.0 40.0" stroke="#ffcf4a" stroke-width="10" stroke-linecap="round"/>
+<path d="M721.0 87.8L705.0 60.1" stroke="#ffcf4a" stroke-width="10" stroke-linecap="round"/>
+<path d="M677.8 131.0L650.1 115.0" stroke="#ffcf4a" stroke-width="10" stroke-linecap="round"/>
+<path d="M688 190a92 92 0 0 1 184 0z" fill="#ffcf4a"/>
+<rect x="570" y="190" width="420" height="275" rx="20" fill="#fff"/>
+<circle cx="620" cy="250" r="17" fill="#ff7a59"/>
+<path d="M665 250h270" stroke="#1b1147" stroke-width="15" stroke-linecap="round"/>
+<circle cx="620" cy="328" r="17" fill="#35c9d6"/>
+<path d="M665 328h210" stroke="#1b1147" stroke-width="15" stroke-linecap="round"/>
+<circle cx="620" cy="406" r="17" fill="#b79cff"/>
+<path d="M665 406h150" stroke="#1b1147" stroke-width="15" stroke-linecap="round"/>
+</svg>
