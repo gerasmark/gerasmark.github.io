@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-projects",
           title: "projects",
-          description: "Research and applications I have built, mostly around LLMs, music and data.",
+          description: "EU-funded projects I work on at Netcompany, followed by my own research and applications.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -30,11 +30,46 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/travel/";
           },
-        },{id: "projects-greek-jobs",
+        },{id: "projects-acceptremote",
+          title: 'AcceptRemote',
+          description: "Making remote operation of vehicles safe, trusted and widely accepted.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/acceptremote/";
+            },},{id: "projects-agroboost",
+          title: 'AGROBOOST',
+          description: "Robotics, AI and augmented reality for safer, more inclusive farming.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/agroboost/";
+            },},{id: "projects-ganndalf",
+          title: 'GANNDALF',
+          description: "Collaboration and decision support tools for investigating cybercrime.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ganndalf/";
+            },},{id: "projects-greek-jobs",
           title: 'Greek Jobs',
           description: "An interactive map of the Greek labour market, built on official statistics.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/greek-jobs/";
+            },},{id: "projects-greenest",
+          title: 'GreeNest',
+          description: "Zero-emission buildings through low-carbon materials and circular construction.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/greenest/";
+            },},{id: "projects-homage",
+          title: 'HOMAGE',
+          description: "Human and AI reasoning combined to keep critical infrastructure resilient.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/homage/";
+            },},{id: "projects-hs4u",
+          title: 'HS4U',
+          description: "Healthier, safer design for large passenger and cruise ships.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/hs4u/";
+            },},{id: "projects-knoware",
+          title: 'KnoWare',
+          description: "Detecting and forecasting emerging capabilities in general-purpose AI.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/knoware/";
             },},{id: "projects-mindpixels",
           title: 'MindPixels',
           description: "EEG signals turned into images, with deep learning baselines for classification.",
