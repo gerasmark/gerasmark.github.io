@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research and applications I have built, mostly around LLMs, music and data.
+description: EU-funded projects I work on at Netcompany, followed by my own research and applications.
 nav: true
 nav_order: 2
-display_categories: [research, applications]
+display_categories: [work, research, applications]
 horizontal: false
 ---
 

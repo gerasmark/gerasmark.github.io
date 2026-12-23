@@ -1,7 +1,11 @@
 <div class="col">
   <a href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">
     <div class="card h-100 hoverable">
-      {% if project.img %}
+      {% if project.logo %}
+        <div class="project-logo">
+          <img src="{{ project.logo | relative_url }}" alt="{{ project.title }} logo">
+        </div>
+      {% elsif project.img %}
         {%
           include figure.liquid
           loading="eager"
